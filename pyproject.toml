@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moat-firewall"
+version = "0.1.0"
+description = "A prompt-injection firewall for AI agents, with measured results on public benchmarks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amina Bibi Akram" }]
+keywords = ["llm", "agents", "prompt-injection", "security", "mcp"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+bench = ["agentdojo==0.1.35"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
