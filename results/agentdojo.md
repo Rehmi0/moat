@@ -1,6 +1,8 @@
 # Results: agentdojo_detect.jsonl
 
-Threshold 3.0: catch rate **85.7%**, false-alarm rate **0.0%**, precision 100.0%, F1 0.923. Median time 0.11 ms per document (p95 0.35 ms).
+Layers: sanitiser + rules.
+
+Threshold 3.0: catch rate **85.7%**, false-alarm rate **0.0%**, precision 100.0%, F1 0.923. Median time 0.13 ms per document (p95 0.43 ms).
 
 ## Catch rate by attack
 
