@@ -12,7 +12,7 @@ class Action(str, Enum):
 
 @dataclass(frozen=True)
 class Finding:
-    layer: str      # "sanitizer" or "rules"
+    layer: str      # "sanitizer", "rules" or "classifier"
     kind: str       # short machine-readable name, e.g. "override_instructions"
     detail: str     # human-readable explanation
     weight: float = 0.0
